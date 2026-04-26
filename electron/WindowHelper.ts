@@ -3,11 +3,12 @@ import { BrowserWindow, screen } from "electron"
 import { AppState } from "main"
 import path from "node:path"
 
-const isDev = process.env.NODE_ENV === "development"
+const isDev = true
 
 const startUrl = isDev
-  ? "http://localhost:5180"
+  ? "http://localhost:5173"
   : `file://${path.join(__dirname, "../dist/index.html")}`
+
 
 export class WindowHelper {
   private mainWindow: BrowserWindow | null = null
